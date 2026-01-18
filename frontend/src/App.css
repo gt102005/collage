@@ -1,0 +1,60 @@
+/* Container holds Sidebar (left) and Main (right) */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Sidebar is fixed to the left */
+.sidebar {
+  width: 260px;
+  background: white;
+  border-right: 1px solid #e0e5f2;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+}
+
+/* Main content is pushed right by sidebar width */
+.main-content {
+  flex: 1;
+  margin-left: 260px;
+  display: flex;
+  flex-direction: column;
+  background-color: #f4f7fe;
+  min-height: 100vh;
+}
+
+/* Content inside the dashboard */
+.content-padding {
+  padding: 30px;
+  flex: 1;
+}
+
+/* Sidebar hover effects */
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 25px;
+  text-decoration: none;
+  color: #a3aed0;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+  background: #f4f7fe;
+  color: #4361ee;
+  border-right: 4px solid #4361ee;
+}
+
+.logout-btn {
+  margin-top: auto;
+  color: #ff4d4f !important;
+}
